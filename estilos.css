@@ -1,0 +1,215 @@
+.Fondo{
+    margin: 0;
+    min-height: 100vh;
+    background-image: url(img/fondo2.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+     color: white;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+}
+html, body {
+    height: 100vh;
+    margin: 0;
+}
+#titulo{
+    font-family: pacifico;
+    color: #040a62;
+    margin-top: 2%;
+    margin-bottom: 0px;
+    font-size: 40px;
+}
+#titulo h1{
+    margin: 0 0 5px 0;
+    padding: 0;
+}
+#slogan h2{
+    font-family: pacifico;
+    color: #fff;
+    margin-top: 0%;
+    text-align: center;
+}
+#enlaces{
+    font-family: pacifico;
+    color: #fff;
+    margin-top: 0 10px;
+}
+#enlaces a{
+    display: inline-block;
+    margin-top: 10px;
+     margin: 0 15px;
+     font-size: 18px;
+    color: #fff;
+    text-decoration: none;
+}
+#enlaces a:hover{
+    color: #040a62;
+    transition: color 0.8s;
+}
+
+#contenedor{
+    width: 80%;
+    margin:  auto;
+}
+#contenedor h1,h2{
+    font-family: pacifico;
+    color: #040a62;
+    text-align: center;
+}
+#principal{
+    height: 1300px;
+}
+header{
+    height: 150px;
+    width: 80%;
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%);
+    background-color: rgba(250, 250, 250, 0.8);
+    z-index: 9999;
+}
+.redes-sociales{
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+    margin: 20px auto 0;
+    padding: 0;
+    list-style-type: none;
+    text-align: center;
+}
+.redes-sociales li{
+    display: inline-block;
+    margin: 0 10px;
+}
+.redes-sociales a i:hover{
+    color: #040a62;
+    transition: color 0.8s;
+    opacity: 0.5;
+}
+#web{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+}
+#web li a{
+    text-decoration: none;
+    padding: 10px;
+    color: #040a62;
+    font-family: pacifico;
+}
+header #web li a{
+    color: #040a62;
+}
+header #web li a:hover{
+    color: #040a62;
+    transition: color 0.8s;
+    opacity: 0.5;
+}   
+.redes-sociales li{
+    display: inline-block;
+}
+.redes-sociales li a{
+    color: #040a62;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    padding: 10px;
+    font-size: 18px;
+}
+#foto{
+    height: 250px;
+}
+#foto img{
+    display: block;
+    margin:  auto;
+    height: 100%;
+}
+figure{
+    width: 50px;
+    text-align: center;
+    float: right;
+    margin: 10px;
+}
+figure img{
+    display: block;
+    border-radius: 50%;
+    width: 100%;
+}
+#logo{
+    display: block;
+    margin: 0 auto;
+    width: 100px;
+}
+section{
+    margin-top: 150px;
+    padding: 10px;
+}
+p{
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    text-align: center;
+}
+.imagenes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin: 20px auto;
+    padding: 0;
+    max-width: 100%;
+}
+
+.imagenes img{
+    flex: 0 1 calc(33.333% - 16px);
+    max-width: calc(33.333% - 16px);
+    height: auto;
+    object-fit: cover;
+    display: block;
+    box-shadow: 0 4px 8px rgba(0, 0.8, 0.8, 0.8);
+}
+.imagenes img:hover{
+    transform: scale(1.05);
+    transition: transform 0.5s ease;
+    box-shadow: 0 4px 8px #040a62;
+}
+.video-responsivo{
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto; 
+}
+.video-responsivo video{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.video-responsivo video:hover{
+    transform: scale(1.03);
+    transition: 0.4s ease;
+    border: 4px solid #040a62;
+    box-shadow: 0 4px 20px rgba(4, 10, 98, 0.8);
+}
+.video-responsivo iframe{
+    width: 80%;
+    max-width: 800px;
+    aspect-ratio: 16/9;
+    height: auto;
+    border: 4px solid #040a62;   
+    border-radius: 20px;         
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    transition: all 0.3s ease;
+}
+
